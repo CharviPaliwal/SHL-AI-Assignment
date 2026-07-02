@@ -45,7 +45,6 @@ def catalog():
 
 @app.post("/chat")
 def chat(request: ChatRequest):
-    import pdb; pdb.set_trace()
     results = search(request.messages[-1].content)
 
     if len(results) == 0:
